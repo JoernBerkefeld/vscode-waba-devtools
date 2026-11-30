@@ -433,7 +433,7 @@
         "@vscode/vsce": "^4.1.1",
         "esbuild": "^0.28.2",
         "eslint": "^10.15.0",
-        "eslint-config-prettier": "^10.1.8",
+        "eslint-config-prettier": "^10.1.9",
         "eslint-plugin-jsdoc": "^65.5.0",
         "eslint-plugin-prettier": "^5.5.7",
         "eslint-plugin-unicorn": "^80.0.0",
