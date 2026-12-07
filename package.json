@@ -439,7 +439,7 @@
         "eslint-plugin-unicorn": "^80.0.0",
         "globals": "^17.14.0",
         "husky": "^9.1.7",
-        "prettier": "^3.10.1",
+        "prettier": "^3.10.2",
         "typescript": "^5.9.3",
         "typescript-eslint": "^8.73.0"
     },
